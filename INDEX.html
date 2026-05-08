@@ -1,0 +1,19 @@
+<!DOCTYPE html> <html lang="es"> <head> <meta charset="UTF-8"> <meta name="viewport"
+content="width=device-width, initial-scale=1.0"> <title>TrophyHunter | Leaderboards</
+title> <link rel="stylesheet" href="style.css"> <link rel="stylesheet" href="https://
+cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"> </head> <body> <nav
+class="navbar"> <div class="logo">TROPHY<span>HUNTER</span></div> <div class="search-bar">
+<input type="text" id="psnID" placeholder="Introduce PSN ID..."> <button
+onclick="fetchUserProfile()"><i class="fa-solid fa-magnifying-glass"></i></button> </div>
+</nav> <main class="container"> <!-- Perfil --> <section class="profile-header"> <div
+class="avatar"><img src="https://via.placeholder.com/80" id="userAvatar"></div> <div
+class="user-stats"> <h1 id="userName">Invitado</h1> <div class="trophy-row"> <span
+class="plat"><i class="fa-solid fa-trophy"></i> <span id="p-count">0</span></span> <span
+class="gold"><i class="fa-solid fa-trophy"></i> <span id="g-count">0</span></span> </div>
+</div> </section> <!-- Clasificaciones --> <section class="leaderboards"> <div
+class="table-container"> <h3>PUNTOS POR CANTIDAD</h3> <table class="ranking-table">
+<thead><tr><th>#</th><th>Usuario</th><th>Puntos</th></tr></thead> <tbody
+id="pointsTable"><!-- Datos --></tbody> </table> </div> <div class="table-container">
+<h3>PUNTOS DE RAREZA</h3> <table class="ranking-table"> <thead><tr><th>#</th><th>Usuario</
+th><th>Rareza</th></tr></thead> <tbody id="rarityTable"><!-- Datos --></tbody> </table> </
+div> </section> </main> <script src="app.js"></script> </body> </html>
